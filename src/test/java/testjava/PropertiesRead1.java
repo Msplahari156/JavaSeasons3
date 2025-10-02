@@ -9,6 +9,8 @@ public class PropertiesRead1 {
 
 	public static void main(String[] args) throws IOException {
 		
+		//assignment11
+		
 		//new FileInputStream("E:\\javaworkspace\\JavaSeasons3\\Properties\\config.properties");
 		//within project so give from folderand file name
 	FileInputStream fis =new FileInputStream("Properties\\config.properties");
